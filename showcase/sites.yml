@@ -2012,3 +2012,46 @@
     - Tailwind
   made_by: Axel Mannessiez
   made_by_url: https://github.com/axmannessiez/IsHelp
+- title: SmallScale
+  url: https://smallscale.es
+  description: Website of SmallScale, a web development studio from Spain. Built with Astro 5 SSR and Tailwind CSS v4, with Strapi as the headless CMS for pages, projects and blog posts.
+  categories:
+    - Corporate website
+    - Digital agency
+    - Blog
+  frontend:
+    - Astro
+    - Tailwind CSS
+  made_by: SmallScale
+  made_by_url: https://smallscale.es
+- title: SāFé Studio
+  url: https://safestudio.es/
+  description: Website for SāFé Studio, [what the business does]. Astro frontend with Strapi as the headless CMS so the client can manage pages and content on their own.
+  categories:
+    - Corporate website
+  frontend:
+    - Astro
+    - Tailwind CSS
+  made_by: SmallScale
+  made_by_url: https://smallscale.es
+- title: F5
+  url: https://f5-out.io/
+  description: Website for F5, [what the business does]. Astro frontend with Strapi as the headless CMS for editable content.
+  categories:
+    - Corporate website
+  frontend:
+    - Astro
+    - Tailwind CSS
+  made_by: SmallScale
+  made_by_url: https://smallscale.es
+- title: AJ Salud
+  url: https://ajsalud.com/
+  description: Website for AJ Salud, [what the business does, e.g. a health clinic]. Astro frontend with Strapi as the headless CMS for services and content.
+  categories:
+    - Corporate website
+    - Health
+  frontend:
+    - Astro
+    - Tailwind CSS
+  made_by: SmallScale
+  made_by_url: https://smallscale.es
